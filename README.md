@@ -13,7 +13,7 @@ New Era University
 - [Oracle Cloud Infrastructure Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=F067427D35045ACCDBFDB805E44C83277289DA68A6D59DC29CB0717C48BF6F38)
 - [Oracle AI Database Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=36A988EF596A879524B99A418137BD53D1CA65876BF5F500E28B3AA88C88569E)
 - [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=8C3BEFADE1F920FBF2CDA91C0605DC66C6982DD3A9FF3FEEB03DBF2CCCC2D6CF)
-- [SQL and Relational Databases 101](PASTE-LINK-HERE)
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/c663545fde6d47f8ba45fcb4327011ed)
 
 ## 🛠️ Technical Skills
 
@@ -41,5 +41,5 @@ New Era University
 
 ## 📫 Connect with Me
 
-- **Email:** [Contact Me](mailto:youremail@gmail.com)
-- **LinkedIn:** [John Allen Estrañero](https://www.linkedin.com/)
+- **Email:** [Contact Me](allenestranero30@gmail.com)
+- **LinkedIn:** [John Allen Estrañero]((https://www.linkedin.com/in/john-allen-estra%C3%B1ero-674612454/))
