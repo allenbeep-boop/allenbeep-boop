@@ -26,10 +26,17 @@ New Era University
 
 **Databases**
 - IBM DB2 Cloud
+- Supabase
 
-**Tools**
+**Development and Productivity Tools**
 - Eclipse
 - Jaspersoft Studio
+
+**Version Control**
+- Git
+- GitHub
+
+**UI/UX and Diagramming**
 - Lucidchart
 
 ## 📫 Connect with Me
