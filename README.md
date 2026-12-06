@@ -41,5 +41,5 @@ New Era University
 
 ## 📫 Connect with Me
 
-- **Email:** [Contact Me](allenestranero30@gmail.com)
-- **LinkedIn:** [John Allen Estrañero]((https://www.linkedin.com/in/john-allen-estra%C3%B1ero-674612454/))
+- **Email:** [allenestranero30@gmail.com](mailto:allenestranero30@gmail.com)
+- **LinkedIn:** [John Allen Estrañero](https://www.linkedin.com/in/john-allen-estra%C3%B1ero-674612454/)
